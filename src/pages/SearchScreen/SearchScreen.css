@@ -1,0 +1,105 @@
+.SearchScreen {
+  height: 100vh;
+  width: 100vw;
+  padding: 20px 4%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* Container for main Pokémon and evolutions */
+.pokemon-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Main Pokémon tile */
+.searchScreen_tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 120px;
+}
+
+.searchScreen_tile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.searchScreen_tile img:hover {
+  transform: scale(1.1);
+}
+
+.searchScreen_tile h3 {
+  margin-top: 6px;
+  font-size: 16px;
+  text-align: center;
+  color: black;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Evolution chain container */
+.evolution-chain {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.evolution-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+}
+
+.evolution-tile img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.evolution-tile img:hover {
+  transform: scale(1.1);
+}
+
+.evolution-tile p {
+  margin-top: 4px;
+  font-size: 12px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Battle info section */
+.battle-info {
+  width: 100%;
+  padding: 10px 4%;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.battle-moves {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.battle-info p {
+  margin: 4px;
+  padding: 6px 10px;
+  background-color: #eee;
+  border-radius: 6px;
+  align-self: flex-start;
+}
